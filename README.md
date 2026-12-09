@@ -38,9 +38,10 @@ This project analyzes student academic activities, technology-related spending, 
 - No statistically significant association was found between preferred career track and internship completion (p = 0.2049).
 
 ## Project Links
-- [Final Project Report](Report/Applied_R_Mini_Project_Report.pdf)
-- [Data Visualizations](Charts/Data_Visualization_Charts.pdf)
+- [Final Project Report](<Report/Applied_R_Mini_Project_Report .pdf>)
+- [Data Visualizations](Charts/Applied_R_Mini_Project_Charts.pdf)
 - [R Script](Scripts/Applied_R_Mini_Project.R)
+
 
 ## Author
 **Menna Wael**
