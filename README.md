@@ -48,9 +48,10 @@ The analysis combines two datasets, performs data preparation and exploratory an
 
 ## Project Links
 
-- [Final Project Report](Report/Applied_R_Mini_Project_Report.pdf)
+- [Final Project Report](<Report/Applied_R_Mini_Project_Report .pdf>)
 - [Data Visualizations](Charts/Applied_R_Mini_Project_Charts.pdf)
 - [R Script](Scripts/Applied_R_Mini_Project.R)
+
 
 ## Author
 
